@@ -1,0 +1,28 @@
+# 本地采集与导出
+*.sqlite*
+*.db
+*.db-wal
+*.db-shm
+*.etl
+*.csv
+*.log
+*.dmp
+*.tmp
+FlowScope-*.html
+
+# 编译产物和本机设置
+*.exe
+*.dll
+*.pdb
+*.zip
+*.obj
+*.user
+*.suo
+.vs/
+.vscode/
+bin/
+obj/
+.env
+.env.*
+Thumbs.db
+Desktop.ini
